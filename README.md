@@ -17,9 +17,16 @@ I am a motivated student and aspiring developer who enjoys building projects and
 
 ---
 
-📊 GitHub Stats
+## 📊 GitHub Stats
 
-⭐ Always improving and working on new projects.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rentsu&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="Rentsu's GitHub statistics" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rentsu&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Rentsu's most used languages" width="43%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Rentsu&amp;theme=github-dark-blue&amp;hide_border=true" alt="Rentsu's contribution streak" />
+</p>
 
 ---
 
