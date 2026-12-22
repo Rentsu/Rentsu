@@ -38,7 +38,6 @@ I am a motivated student and aspiring developer who enjoys building projects and
 ---
 
 [![GitHub Followers](https://img.shields.io/github/followers/Rentsu?label=Followers&style=flat-square&color=0e75b6)](https://github.com/Rentsu)
-![Profile Views](https://komarev.com/ghpvc/?username=Rentsu&label=Profile%20Views&color=0e75b6&style=flat-square)
 ---
 
 "Learning today, building tomorrow."
