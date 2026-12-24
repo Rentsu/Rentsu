@@ -11,7 +11,7 @@ I am a motivated student and aspiring developer who enjoys building projects and
 
 🛠️ Tech Stack
 
-- 💻 Programming: JavaScript, Pyton, C++, Java
+- 💻 Programming: JavaScript, Python, C++, Java
 - 🌐 Web Development: HTML, CSS, Basic Frontend Development
 - ⚙️ Tools: Git, GitHub, VS Code
 
